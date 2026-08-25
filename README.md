@@ -29,11 +29,19 @@
 
 ## 效果
 
-| 浅色壁纸 | 深色壁纸 |
-|---------|---------|
-| 半透明暗玻璃卡片浮在彩色壁纸上 | 同样通透，文字始终清晰 |
+<p align="center">
+  <img src="screenshot.png" width="70%" alt="YearProgress 玻璃拟态小部件预览">
+</p>
 
-> 小部件本质是一张 Canvas 绘制的图塞进桌面，所以任何风格都能实现——方块进度、毛玻璃、渐变、圆环，全在 `YearProgressRenderer.kt` 里。
+> 实际效果：半透明磨砂玻璃卡片浮在桌面壁纸上，白色文字始终清晰，当前月份用绿色斜纹标记。
+
+---
+
+## 使用教程
+
+B 站视频（怎么把它放到手机桌面、安装与使用）：
+
+- 📺 [YearProgress 使用教程](https://www.bilibili.com/video/BV1Tvh56eEtX/?share_source=copy_web&vd_source=3dd60b9c55eccb67906da1dfb00eb90c)
 
 ---
 
@@ -81,6 +89,8 @@ APK 位置: ...\app\build\outputs\apk\debug\app-debug.apk
 2. 手机文件管理里点这个 apk → 同意「允许安装未知来源」→ 安装
 3. 桌面长按空白处 → 小组件 → 找到 **"YearProgress · 年度进度"** → 拖到桌面
 4. **完工！** 🎉
+
+> 完整操作演示也可以看 [B 站视频教程](https://www.bilibili.com/video/BV1Tvh56eEtX/?share_source=copy_web&vd_source=3dd60b9c55eccb67906da1dfb00eb90c)。
 
 ---
 

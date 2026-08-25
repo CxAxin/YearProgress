@@ -21,7 +21,7 @@
 
 不想编译？已打包好可直接安装的 APK：
 
-- 📦 **[app-debug.apk](https://github.com/CxAxin/YearProgress/releases/download/v1.0.0/app-debug.apk)**（GitHub Release v1.0.0）
+- 📦 **[YearProgress.apk](https://github.com/CxAxin/YearProgress/releases/download/v1.0.0/YearProgress.apk)**（GitHub Release v1.0.0）
 
 下载后手机开启「安装未知应用」权限即可安装（见下方「装到手机」）。
 
@@ -85,7 +85,7 @@ APK 位置: ...\app\build\outputs\apk\debug\app-debug.apk
 
 ### 4. 装到手机
 
-1. 把 `app-debug.apk` 拷到手机（微信文件传输助手 / USB / 网盘都行）
+1. 把 `YearProgress.apk` 拷到手机（微信文件传输助手 / USB / 网盘都行）
 2. 手机文件管理里点这个 apk → 同意「允许安装未知来源」→ 安装
 3. 桌面长按空白处 → 小组件 → 找到 **"YearProgress · 年度进度"** → 拖到桌面
 4. **完工！** 🎉

@@ -1,0 +1,47 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Java / Kotlin class files
+*.class
+*.dex
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration (SDK path, etc) — keep out of git
+local.properties
+
+# Log / OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore / signing files (NEVER commit)
+*.keystore
+*.jks
+*.p12
+
+# Captures / native build
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keep the Gradle wrapper jar so a fresh clone can build without Gradle installed
+!gradle/wrapper/gradle-wrapper.jar

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  应用图标: 12 个圆角方块 + 鲜绿斜线
+  108x108 dp 画布, 内容区 72x72 dp (centered)
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 背景: 圆角矩形 -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- 12 个方块 - 模拟 7 月 (前 6 个已过, 第 7 个当月) -->
+    <!-- 位置计算: 内容区从 x=18,y=42 起, 每个方块 5.5x5.5, 间隔 0.5 -->
+
+    <!-- 已过去的月份 (1-6) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M18,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M24,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M30,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M36,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M42,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M48,42h5.5v5.5h-5.5z" />
+
+    <!-- 当月 (7) - 完整方块 + 斜线 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M54,42h5.5v5.5h-5.5z" />
+    <!-- 斜线纹理覆盖在 7 月方块上 -->
+    <path android:fillColor="#3DDC84" android:pathData="M54,47.5l5.5,-5.5l0,1.2l-4.3,4.3z" />
+
+    <!-- 未过去的月份 (8-12) -->
+    <path android:fillColor="#3C4043" android:pathData="M60,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#3C4043" android:pathData="M66,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#3C4043" android:pathData="M72,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#3C4043" android:pathData="M78,42h5.5v5.5h-5.5z" />
+    <path android:fillColor="#3C4043" android:pathData="M84,42h5.5v5.5h-5.5z" />
+
+    <!-- 百分比 56% 文本占位(用作图形装饰) -->
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M18,60 L90,60 L90,76 L18,76 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,60 L18,76 L21,76 L21,60 Z" />
+
+    <!-- 副标题条 -->
+    <path android:fillColor="#5F6368" android:pathData="M18,82h72v3h-72z" />
+    <path android:fillColor="#5F6368" android:pathData="M18,87h40v3h-40z" />
+
+</vector>

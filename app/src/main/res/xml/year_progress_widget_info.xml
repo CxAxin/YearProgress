@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AppWidget 元信息:
+  - minWidth/minHeight: 最小尺寸 (4x2 单元 ≈ 250x110dp)
+  - targetCellWidth/Height: 期望占几格
+  - updatePeriodMillis: 系统兜底更新周期(毫秒),但实际由 WorkManager 接管
+  - previewImage: 长按桌面选 widget 时显示的预览
+  - widgetCategory: home_screen 表示桌面
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:initialKeyguardLayout="@layout/year_progress_widget"
+    android:initialLayout="@layout/year_progress_widget"
+    android:minWidth="250dp"
+    android:minHeight="110dp"
+    android:previewImage="@drawable/ic_launcher"
+    android:previewLayout="@layout/year_progress_widget"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellHeight="2"
+    android:targetCellWidth="4"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen"
+    android:description="@string/widget_description" />

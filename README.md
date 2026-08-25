@@ -17,6 +17,16 @@
 
 ---
 
+## 直接下载
+
+不想编译？已打包好可直接安装的 APK：
+
+- 📦 **[app-debug.apk](https://github.com/CxAxin/YearProgress/releases/download/v1.0.0/app-debug.apk)**（GitHub Release v1.0.0）
+
+下载后手机开启「安装未知应用」权限即可安装（见下方「装到手机」）。
+
+---
+
 ## 效果
 
 | 浅色壁纸 | 深色壁纸 |
